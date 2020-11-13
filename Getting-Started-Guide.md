@@ -79,7 +79,7 @@ The [AEM Administrator](#roles) begins with a fresh instance of AEM as a Cloud S
 
      * The **Title** should be descriptive.
      * The **Name** will become the node name in the repository.
-       * It will be automatically generated based on the title and adjusted according to [AEM naming conventions.](/help/implementing/developing/introduction/naming-conventions.md)
+       * It will be automatically generated based on the title and adjusted according to [AEM naming conventions.](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/implementing/developing/naming-conventions.html)
        * It can be adjusted if necessary.
 
 1. Tap or click **Create** to finish creating the site based on the template.
@@ -98,9 +98,9 @@ The site is now created and can be viewed in the Sites console.
 
 The site is fully-functional in AEM including support for:
 
-* [Page Editor](/help/sites-cloud/authoring/fundamentals/editing-content.md) and [Template Editor](/help/sites-cloud/authoring/features/templates.md)
-* [Core Components](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/introduction.html?lang=en#core-components-introduction) and [Style System](/help/sites-cloud/authoring/features/style-system.md)
-* [Responsive Layout](/help/sites-cloud/authoring/features/responsive-layout.md)
+* [Page Editor](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/sites/authoring/fundamentals/editing-content.html) and [Template Editor](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/sites/authoring/features/templates.html)
+* [Core Components](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/introduction.html) and [Style System](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/sites/authoring/features/style-system.html)
+* [Responsive Layout](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/sites/authoring/features/responsive-layout.html)
 * [Adobe Client Data Layer](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/developing/data-layer/overview.html?lang=en#developing)
 
 Because it is fully-functional, the site can now be passed on to the [Site Authors](#roles) to begin creating content while at the same time your web agency and [Front-End Developers](#roles) customize the site. These parallel activities accelerate delivery of the final site and improves time-to-value.
@@ -109,7 +109,7 @@ Because it is fully-functional, the site can now be passed on to the [Site Autho
 
 While your [Site Authors](#roles) are creating content, you can pass on the site's theme to your [Front-End Developers](#roles) at your web agency.
 
-1. Open the Sites console, select the new site, and open the [Sites rail.](/help/sites-cloud/authoring/getting-started/basic-handling.md#rail-selector)
+1. Open the Sites console, select the new site, and open the [Sites rail.](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/sites/authoring/getting-started/basic-handling.html#rail-selector)
 
    ![Download theme sources](assets/download-theme.png)
 
