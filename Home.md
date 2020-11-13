@@ -2,7 +2,7 @@
 
 Welcome to Sites-30 wiki!
 
->[!NOTE]
+>[!CAUTION]
 >The Sites-30 features including the `aem-site-template-basic` is currently in a limited pilot release, but we welcome your feedback on features and functionality.
 
 The Sites-30 pilot program introduces exciting new features to AEM as a Cloud Service, accelerating deployment of custom-branded sites based on new site templates.
