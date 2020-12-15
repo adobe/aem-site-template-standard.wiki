@@ -28,7 +28,7 @@ By eliminating the requirement for Java programming or AEM-specific and separati
 5. Once logged-in, open the path of your site's "en" page (eg. /content/monday/en.html) – see how the content that you have edited in AEM is displayed in that local proxy server.
 6. Open the "theme-sources" folder in your favorite code editor to start editing the sources (eg. the colors in the file src/site/_variables.scss), and see how the changes done to those files are reflected on the proxy server (with a delay of a few seconds after having saved the file).
 
-### C. Deploying your changes to AEM:
+### C. Deploy the updated theme to AEM:
 
 1. In GitHub, go to the [personal access token](https://github.com/settings/tokens) console, click "Generate new token", name the token in the "Note" field (eg. "AEM Sites-30"), select at least the "repo/repo:invite" checkbox, validate "Generate token", and store that token in some password manager of yours.
 2. Create a [new GitHub repository](https://github.com/new), give it a name (e.g. "monday-theme"), make it public, and validate "Create repository".
