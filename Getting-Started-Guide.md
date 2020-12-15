@@ -1,5 +1,8 @@
 # Sites-30 Pilot Getting Started Guide {#sites-30-pilot}
 
+>[!CAUTION]
+>This page contains outdated instructions.
+
 Quickly get aquatinted with the new Sites-30 features and gain experience by using them in a simple example.
 
 ## Introduction {#introduction}
