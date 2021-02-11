@@ -30,7 +30,7 @@ By eliminating the requirement for Java programming or AEM-specific and separati
 
 ### C. Deploy the updated theme to AEM:
 
-1. In GitHub, go to the [personal access token](https://github.com/settings/tokens) console, click "Generate new token", name the token in the "Note" field (eg. "AEM Sites-30"), select at least the "repo/repo:invite" checkbox, validate "Generate token", and store that token in some password manager of yours.
+1. In GitHub, go to the [personal access token](https://github.com/settings/tokens) console, click "Generate new token", name the token in the "Note" field (eg. "AEM Sites-30"), check all of "repo" and "workflow", validate "Generate token", and store that token in some password manager of yours.
 2. Create a [new GitHub repository](https://github.com/new), give it a name (e.g. "monday-theme"), make it public, and validate "Create repository".
 3. In the "Settings" tab of that repository, select "Secrets" and create the following 3 secrets:
    * `GIT_TOKEN`: Enter your previously created token as value.
