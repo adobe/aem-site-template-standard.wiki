@@ -13,7 +13,7 @@ By eliminating the requirement for Java programming or AEM-specific and separati
 
 1. In the AEM "Sites" console (/sites.html), click the blue "Create" button and choose "Site (Template)".\
 **Note:** If you only have a "Site" entry in the drop-down, then please contact me to enable the Sites-30 feature on that instance.
-2. In the "Create Site" wizard, click "Import" and from your disk upload the [Basic Site Template 4.0.0](https://github.com/adobe/aem-site-template-basic/releases/download/v4.0.0/aem-site-template-basic-4.0.0.zip).
+2. In the "Create Site" wizard, click "Import" and from your disk upload the zip of the latest [Basic Site Template](https://github.com/adobe/aem-site-template-basic/releases) release.
 3. Still in the wizard, select the uploaded template, click "Next", provide a Site title (e.g. "Monday"), and click "Create", and "Done".
 4. In the site admin, see the created site that can be edited by selecting the "My Site | en" page and choosing "Edit" from the toolbar – do some edits on the page.
 
